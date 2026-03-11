@@ -1,0 +1,35 @@
+Benchmark                             (hits_percentage)  (size)  Mode  Cnt  Score    Error  Units
+ParameterizedPrimitive.countBaseline                  0     100  avgt    5  0.018 ±  0.001  us/op
+ParameterizedPrimitive.countOpto                      0     100  avgt    5  0.018 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                  0    1000  avgt    5  0.175 ±  0.003  us/op
+ParameterizedPrimitive.countOpto                      0    1000  avgt    5  0.175 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                  0   10000  avgt    5  1.702 ±  0.009  us/op
+ParameterizedPrimitive.countOpto                      0   10000  avgt    5  1.696 ±  0.020  us/op
+
+ParameterizedPrimitive.countBaseline                 15     100  avgt    5  0.029 ±  0.001  us/op
+ParameterizedPrimitive.countOpto                     15     100  avgt    5  0.026 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                 15    1000  avgt    5  0.256 ±  0.010  us/op
+ParameterizedPrimitive.countOpto                     15    1000  avgt    5  0.250 ±  0.006  us/op
+ParameterizedPrimitive.countBaseline                 15   10000  avgt    5  2.752 ±  0.110  us/op
+ParameterizedPrimitive.countOpto                     15   10000  avgt    5  2.717 ±  0.071  us/op
+
+ParameterizedPrimitive.countBaseline                 50     100  avgt    5  0.037 ±  0.001  us/op
+ParameterizedPrimitive.countOpto                     50     100  avgt    5  0.021 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                 50    1000  avgt    5  0.494 ±  0.032  us/op
+ParameterizedPrimitive.countOpto                     50    1000  avgt    5  0.262 ±  0.003  us/op
+ParameterizedPrimitive.countBaseline                 50   10000  avgt    5  5.043 ±  0.033  us/op
+ParameterizedPrimitive.countOpto                     50   10000  avgt    5  2.690 ±  0.051  us/op
+
+ParameterizedPrimitive.countBaseline                 85     100  avgt    5  0.027 ±  0.001  us/op
+ParameterizedPrimitive.countOpto                     85     100  avgt    5  0.027 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                 85    1000  avgt    5  0.264 ±  0.009  us/op
+ParameterizedPrimitive.countOpto                     85    1000  avgt    5  0.267 ±  0.006  us/op
+ParameterizedPrimitive.countBaseline                 85   10000  avgt    5  2.899 ±  0.056  us/op
+ParameterizedPrimitive.countOpto                     85   10000  avgt    5  2.880 ±  0.088  us/op
+
+ParameterizedPrimitive.countBaseline                100     100  avgt    5  0.016 ±  0.001  us/op
+ParameterizedPrimitive.countOpto                    100     100  avgt    5  0.016 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                100    1000  avgt    5  0.159 ±  0.001  us/op
+ParameterizedPrimitive.countOpto                    100    1000  avgt    5  0.159 ±  0.001  us/op
+ParameterizedPrimitive.countBaseline                100   10000  avgt    5  1.525 ±  0.014  us/op
+ParameterizedPrimitive.countOpto                    100   10000  avgt    5  1.525 ±  0.010  us/op
